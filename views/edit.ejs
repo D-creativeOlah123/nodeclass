@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit</title>
+</head>
+<body>
+   <form action="/edittodo/<%= editId %>" method="POST" class="row g-2 mb-4">
+     <div class="col">
+        <input class="form-control" value="<%= editTitle %>" type="text" name="newTitle" placeholder="edit title" required>
+      </div>
+      <div class="col">
+        <input class="form-control" value="<%= editDescription %>" type="text" name="newDescription" placeholder=" Edit Description">
+      </div>
+      <div class="col-auto">
+        <button class="btn btn-primary" type="submit">Edit task</button>
+      </div>
+   </form>
+</body>
+</html>
